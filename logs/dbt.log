@@ -1,0 +1,97 @@
+[0m17:35:30.035357 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E1D856BDF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E1D94FBD00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E1D94FBAF0>]}
+
+
+============================== 17:35:30.112089 | 0fe1b38f-5e41-42a4-a329-7c3eefbecdec ==============================
+[0m17:35:30.112089 [info ] [MainThread]: Running with dbt=1.10.22
+[0m17:35:30.112089 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'fail_fast': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'log_format': 'default', 'target_path': 'None', 'version_check': 'True', 'empty': 'None', 'printer_width': '80', 'partial_parse': 'True', 'introspect': 'True', 'log_path': 'logs', 'warn_error': 'None', 'write_json': 'True', 'invocation_command': 'dbt init', 'no_print': 'None', 'quiet': 'False', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Daksh\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m17:36:40.308759 [debug] [MainThread]: Starter project path: C:\Users\Daksh\Desktop\dbt tutorial\.venv\lib\site-packages\dbt\include\starter_project
+[0m17:36:40.361181 [info ] [MainThread]: 
+Your new dbt project "daksh_dbt_tutorial" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:36:40.362183 [info ] [MainThread]: Setting up your profile.
+[0m17:37:27.703496 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m17:37:27.703496 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m17:37:27.704496 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m17:43:50.305230 [info ] [MainThread]: Profile daksh_dbt_tutorial written to C:\Users\Daksh\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m17:43:50.307758 [debug] [MainThread]: Command `dbt init` succeeded at 17:43:50.307758 after 500.39 seconds
+[0m17:43:50.309657 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E1D856BDF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E1DA9A6460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E1D93478B0>]}
+[0m17:43:50.310662 [debug] [MainThread]: Flushing usage events
+[0m17:43:51.544862 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:44:31.679888 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029612AEBEE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029612C93B50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000296138C7940>]}
+
+
+============================== 17:44:31.686271 | 54f46292-0660-4b96-bdbc-c566a81a0064 ==============================
+[0m17:44:31.686271 [info ] [MainThread]: Running with dbt=1.10.22
+[0m17:44:31.694406 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'debug': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'invocation_command': 'dbt debug', 'no_print': 'None', 'version_check': 'True', 'empty': 'None', 'printer_width': '80', 'partial_parse': 'True', 'log_path': 'logs', 'introspect': 'True', 'warn_error': 'None', 'write_json': 'True', 'quiet': 'False', 'target_path': 'None', 'log_format': 'default', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Daksh\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m17:44:31.876517 [info ] [MainThread]: dbt version: 1.10.22
+[0m17:44:31.876517 [info ] [MainThread]: python version: 3.9.13
+[0m17:44:31.876517 [info ] [MainThread]: python path: C:\Users\Daksh\Desktop\dbt tutorial\.venv\Scripts\python.exe
+[0m17:44:31.876517 [info ] [MainThread]: os info: Windows-10-10.0.28020-SP0
+[0m17:44:34.441262 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m17:44:34.443002 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m17:44:34.443002 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m17:44:39.533902 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.postgres'
+[0m17:44:39.533902 [info ] [MainThread]: Using profiles dir at C:\Users\Daksh\.dbt
+[0m17:44:39.533902 [info ] [MainThread]: Using profiles.yml file at C:\Users\Daksh\.dbt\profiles.yml
+[0m17:44:39.533902 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Daksh\Desktop\dbt tutorial\dbt_project.yml
+[0m17:44:39.533902 [info ] [MainThread]: Configuration:
+[0m17:44:39.533902 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m17:44:39.533902 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m17:44:39.542280 [info ] [MainThread]: Required dependencies:
+[0m17:44:39.542280 [debug] [MainThread]: Executing "git --help"
+[0m17:44:39.603129 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m17:44:39.603129 [debug] [MainThread]: STDERR: "b''"
+[0m17:44:39.604216 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m17:44:39.605270 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m17:44:39.606250 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m17:44:39.606250 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "dbt_project", target "dev" invalid: Runtime Error
+    Could not find adapter type postgres!
+
+
+[0m17:44:39.607229 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Daksh\Desktop\dbt tutorial\dbt_project.yml> not found
+
+[0m17:44:39.608159 [debug] [MainThread]: Command `dbt debug` failed at 17:44:39.608159 after 8.04 seconds
+[0m17:44:39.609160 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029612AEBEE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029613ADB700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029613A50C10>]}
+[0m17:44:39.610161 [debug] [MainThread]: Flushing usage events
+[0m17:44:40.877563 [debug] [MainThread]: An error was encountered while trying to flush usage events
+{"data":{"log_version":3,"version":"=2.0.0-preview.193"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019f231f-3aa7-7c82-83e1-b7dc156aedef","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.193","name":"MainReportVersion","pid":15804,"thread":"tokio-rt-worker","ts":"2026-07-02T13:57:57.038876Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Daksh\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019f231f-3aa7-7c82-83e1-b7dc156aedef","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false,\"manage_state\":false}","name":"MainReportArgs","pid":15804,"thread":"tokio-rt-worker","ts":"2026-07-02T13:57:57.038997Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f231f-3aa7-7c82-83e1-b7dc156aedef","level":"debug","msg":"No platform credentials found, skipping remote license","name":"Generic","pid":15804,"thread":"tokio-rt-worker","ts":"2026-07-02T13:57:57.079281Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f231f-3aa7-7c82-83e1-b7dc156aedef","level":"debug","msg":"Requesting trial license from https://cloud.getdbt.com/api/private/trial-licenses/","name":"Generic","pid":15804,"thread":"main","ts":"2026-07-02T13:57:59.618176Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f231f-3aa7-7c82-83e1-b7dc156aedef","level":"debug","msg":"Trial license retrieved","name":"Generic","pid":15804,"thread":"main","ts":"2026-07-02T13:58:00.457541Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019f231f-3aa7-7c82-83e1-b7dc156aedef","level":"debug","msg":"License loaded from trial license server","name":"Generic","pid":15804,"thread":"tokio-rt-worker","ts":"2026-07-02T13:58:01.120035Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"valid\",\n  \"licensing_enabled\": true,\n  \"features\": [\n    \"compare\",\n    \"strict-static-analysis\"\n  ],\n  \"issued_at\": \"2026-07-02T13:58:00+00:00\",\n  \"expires_at\": \"2026-07-16T13:38:27+00:00\",\n  \"license_type\": \"trial\",\n  \"machine_id\": \"0eff3b5e5f93a06f09039f8fe51d40519fe0a621a36b002b4f5c1cbdaf277d7c\",\n  \"days_remaining\": 13,\n  \"trial_start_date\": \"2026-07-02T13:38:27+00:00\"\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019f231f-3aa7-7c82-83e1-b7dc156aedef","level":"info","msg":"{\n  \"status\": \"valid\",\n  \"licensing_enabled\": true,\n  \"features\": [\n    \"compare\",\n    \"strict-static-analysis\"\n  ],\n  \"issued_at\": \"2026-07-02T13:58:00+00:00\",\n  \"expires_at\": \"2026-07-16T13:38:27+00:00\",\n  \"license_type\": \"trial\",\n  \"machine_id\": \"0eff3b5e5f93a06f09039f8fe51d40519fe0a621a36b002b4f5c1cbdaf277d7c\",\n  \"days_remaining\": 13,\n  \"trial_start_date\": \"2026-07-02T13:38:27+00:00\"\n}","name":"ShowNode","pid":15804,"thread":"tokio-rt-worker","ts":"2026-07-02T13:58:01.723516Z"}}
+{"data":{"completed_at":"2026-07-02T13:58:01.939048Z","elapsed":4.9008708000183105,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019f231f-3aa7-7c82-83e1-b7dc156aedef","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [4.9s]","name":"CommandCompleted","pid":15804,"thread":"tokio-rt-worker","ts":"2026-07-02T13:58:01.939428Z"}}
+[0m16:18:21.046358 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DAEF1BEB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DAFE55EB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DAFE55D00>]}
+
+
+============================== 16:18:21.078498 | 7e1b1ab6-2c0d-4233-be74-e94a2c60043d ==============================
+[0m16:18:21.078498 [info ] [MainThread]: Running with dbt=1.10.22
+[0m16:18:21.078498 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'fail_fast': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt parse', 'no_print': 'None', 'version_check': 'True', 'empty': 'None', 'printer_width': '80', 'partial_parse': 'True', 'log_path': 'logs', 'log_format': 'default', 'warn_error': 'None', 'write_json': 'True', 'target_path': 'None', 'introspect': 'True', 'quiet': 'False', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\Daksh\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m16:18:21.078498 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Daksh\Desktop\dbt tutorial\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:18:21.078498 [debug] [MainThread]: Command `dbt parse` failed at 16:18:21.078498 after 0.15 seconds
+[0m16:18:21.078498 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DAEF1BEB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DAFE55DC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025DAFEADEB0>]}
+[0m16:18:21.094682 [debug] [MainThread]: Flushing usage events
+[0m16:18:22.522694 [debug] [MainThread]: An error was encountered while trying to flush usage events
